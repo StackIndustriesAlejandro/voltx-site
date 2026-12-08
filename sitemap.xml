@@ -576,4 +576,16 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://voltx.grp-x.com/es/products/electroducto-encapsulado/vx-151-alumiline/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://voltx.grp-x.com/products/enclosed-conductor-rail/vx-151-alumiline/"/>
   </url>
+  <url>
+    <loc>https://voltx.grp-x.com/download-catalog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voltx.grp-x.com/download-catalog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voltx.grp-x.com/es/descargar-catalogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voltx.grp-x.com/download-catalog/"/>
+  </url>
+  <url>
+    <loc>https://voltx.grp-x.com/es/descargar-catalogo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voltx.grp-x.com/download-catalog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voltx.grp-x.com/es/descargar-catalogo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voltx.grp-x.com/download-catalog/"/>
+  </url>
 </urlset>

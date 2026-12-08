@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /assets/docs/
+Disallow: /catalog-ready/
+Disallow: /es/catalogo-listo/
 
 Sitemap: https://voltx.grp-x.com/sitemap.xml
