@@ -1,0 +1,39 @@
+body{margin:0}
+a{color:#02304F}a:hover{color:#B45200}
+.hero{background:linear-gradient(90deg,#011B2E 0%,rgba(1,27,46,.82) 50%,rgba(1,27,46,.35) 100%),url(/assets/img/foto-acereria.jpg) center/cover}
+.hero2{background:linear-gradient(90deg,#011B2E 0%,rgba(1,27,46,.82) 55%,rgba(1,27,46,.4) 100%),url(/assets/img/foto-gancho.jpg) center/cover}
+.hero3{background:linear-gradient(90deg,#011B2E 0%,rgba(1,27,46,.85) 55%,rgba(1,27,46,.45) 100%),url(/assets/img/foto-nave.jpg) center/cover}
+.nav a{color:#fff;text-decoration:none}.nav a:hover{color:#F27507}
+.ft a{color:#D5DEE5;text-decoration:none}.ft a:hover{color:#fff}
+:root{--gut:32px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+img{max-width:100%}
+.menu-btn{display:none;background:transparent;border:0;width:48px;height:48px;padding:12px;cursor:pointer;margin-left:auto}
+.mbar{display:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #F27507;outline-offset:2px}
+.legal h2{font-size:18px;font-weight:800;color:#02304F;text-transform:uppercase;margin:28px 0 6px}
+.legal p{margin:0 0 10px}
+@media (max-width:860px){
+:root{--gut:20px}
+.site-header .nav{gap:8px 14px!important}
+.site-header .nav>a:first-child img{height:34px!important}
+.menu-btn{display:inline-flex;order:3;margin-left:0}
+.site-header .lang{margin-left:auto;order:1}
+.site-header .nav>a:last-child{display:none!important}
+#mainnav{display:none!important;order:5;flex:1 1 100%!important;flex-direction:column;gap:0!important;padding:6px 0 10px}
+#mainnav a{padding:12px 0!important;border-bottom:1px solid #2D5470!important;font-size:16px!important}
+.site-header.open #mainnav{display:flex!important}
+.hero,.hero2,.hero3{background-position:65% center}
+section[class^=hero]>div[aria-hidden]{clip-path:polygon(90% 0,96% 0,100% 7%,100% 16%)!important}
+.hero{background-image:linear-gradient(90deg,rgba(1,27,46,.94),rgba(1,27,46,.86)),url(/assets/img/foto-acereria.jpg)}
+.hero2{background-image:linear-gradient(90deg,rgba(1,27,46,.94),rgba(1,27,46,.86)),url(/assets/img/foto-gancho.jpg)}
+.hero3{background-image:linear-gradient(90deg,rgba(1,27,46,.94),rgba(1,27,46,.86)),url(/assets/img/foto-nave.jpg)}
+section[class^=hero]>div[style*="padding-top: 96px"]{padding-top:56px!important;padding-bottom:56px!important}
+section[class^=hero]>div[style*="padding-top: 72px"]{padding-top:48px!important;padding-bottom:48px!important}
+section[style*="padding: 72px 0"]{padding-top:48px!important;padding-bottom:48px!important}
+.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#011B2E;border-top:3px solid #F27507}
+.mbar a{color:#fff;text-decoration:none;text-align:center;font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:16px 6px;font-family:'Archivo',system-ui,sans-serif}
+.mbar a.q{background:#F27507;color:#011B2E}
+body{padding-bottom:58px}
+}
